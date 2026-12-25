@@ -14,7 +14,7 @@ class DDBQueryArgs(Namespace):
     sort_expr: str | None = Arg(positional=True)
     items: list[str] | None = Arg(action="append")
     output: Path | None = Arg("-o")
-    raw: bool
+    use_raw: bool = Arg("-r", "--raw")
 
 
 @entrypoint

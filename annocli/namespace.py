@@ -137,6 +137,7 @@ class _Attr:
             **({"required": True} if self.required and not self.positional else {}),
             **({"default": self.default} if self.has_default else {}),
             **({"nargs": self.nargs} if self.nargs else {}),
+            **({"dest": self.name} if not self.positional else {}),
         }
 
     @cached_property
